@@ -1,0 +1,189 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Kural Coders — About Our Company</title>
+  <meta name="description" content="A small, fast-moving IT team building modern websites & apps while mentoring new developers." />
+  <link rel="icon" href="favicon.ico" />
+  <style>
+    :root{
+      --bg:#0f172a;          /* deep slate */
+      --card:#111827;        /* near-black */
+      --text:#e5e7eb;        /* light gray */
+      --muted:#94a3b8;       /* slate */
+      --brand:#38bdf8;       /* sky */
+      --accent:#a78bfa;      /* violet */
+      --ok:#22c55e;          /* green */
+      --max:1080px;
+      --radius:16px;
+      --shadow:0 10px 25px rgba(0,0,0,.35);
+    }
+    *{box-sizing:border-box}
+    html,body{margin:0;padding:0;background:linear-gradient(180deg,#0b1220,#0f172a);color:var(--text);font-family:system-ui,-apple-system,Segoe UI,Roboto,Inter,Helvetica,Arial,sans-serif;}
+    a{color:var(--brand);text-decoration:none}
+    a:hover{text-decoration:underline}
+    .container{max-width:var(--max);margin:0 auto;padding:24px}
+    header{position:sticky;top:0;background:rgba(17,24,39,.85);backdrop-filter:saturate(150%) blur(8px);border-bottom:1px solid rgba(148,163,184,.15);z-index:50}
+    .nav{display:flex;align-items:center;justify-content:space-between;gap:16px}
+    .brand{display:flex;align-items:center;gap:10px;font-weight:700;letter-spacing:.3px}
+    .logo{width:28px;height:28px;border-radius:8px;background:linear-gradient(135deg,var(--brand),var(--accent));box-shadow:var(--shadow)}
+    nav ul{display:flex;list-style:none;margin:0;padding:0;gap:18px}
+    nav a{color:var(--text);opacity:.9}
+
+    .hero{padding:72px 0}
+    .hero .wrap{display:grid;grid-template-columns:1.2fr .8fr;gap:28px;align-items:center}
+    .badge{display:inline-flex;align-items:center;gap:10px;border:1px solid rgba(148,163,184,.25);border-radius:999px;padding:6px 12px;font-size:12px;color:var(--muted);}
+    .badge .dot{width:8px;height:8px;border-radius:50%;background:var(--ok);box-shadow:0 0 0 6px rgba(34,197,94,.15)}
+    h1{font-size:clamp(28px,5vw,44px);margin:14px 0 12px;line-height:1.1}
+    p.lead{font-size:clamp(16px,2.6vw,18px);color:var(--muted);margin:0 0 18px}
+    .cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:8px}
+    .btn{border:none;border-radius:12px;padding:12px 16px;background:var(--brand);color:#001018;font-weight:700;cursor:pointer;box-shadow:var(--shadow)}
+    .btn.secondary{background:transparent;border:1px solid rgba(148,163,184,.35);color:var(--text)}
+
+    .card{background:linear-gradient(180deg,rgba(148,163,184,.08),rgba(148,163,184,.04));border:1px solid rgba(148,163,184,.18);border-radius:var(--radius);padding:22px;box-shadow:var(--shadow)}
+
+    .grid{display:grid;gap:18px}
+    .grid.cols-3{grid-template-columns:repeat(3,1fr)}
+    .grid.cols-2{grid-template-columns:repeat(2,1fr)}
+
+    section{padding:36px 0}
+    h2{font-size:clamp(22px,3.4vw,28px);margin:0 0 14px}
+    .muted{color:var(--muted)}
+
+    .list{display:grid;gap:10px}
+    .list li{display:flex;gap:10px;align-items:flex-start}
+    .chip{font-size:12px;border:1px solid rgba(148,163,184,.25);padding:6px 10px;border-radius:999px;color:var(--muted)}
+
+    .footer{padding:26px 0;border-top:1px solid rgba(148,163,184,.15);color:var(--muted)}
+
+    @media (max-width: 880px){
+      .hero .wrap{grid-template-columns:1fr}
+      .grid.cols-3{grid-template-columns:1fr}
+      .grid.cols-2{grid-template-columns:1fr}
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <div class="brand">
+        <div class="logo" aria-hidden="true"></div>
+        <span>Kural Coders</span>
+      </div>
+      <nav aria-label="Main navigation">
+        <ul>
+          <li><a href="#about">About</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#mentorship">Mentorship</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container wrap">
+        <div>
+          <span class="badge"><span class="dot"></span> Available for small projects</span>
+          <h1>We build useful web apps and grow new developers along the way.</h1>
+          <p class="lead">BrightDevs is a small, fast-moving IT team. We design and ship clean, responsive websites and simple web apps for startups and local businesses — while mentoring beginners in HTML, CSS, JavaScript, Python, and SQL.</p>
+          <div class="cta">
+            <a class="btn" href="#contact">Start a project</a>
+            <a class="btn secondary" href="#services">See services</a>
+          </div>
+        </div>
+        <div class="card">
+          <h3 style="margin:0 0 6px">Quick facts</h3>
+          <ul class="list" style="margin:0;padding-left:0;list-style:none">
+            <li>✅ Focused on small, fast deliveries</li>
+            <li>✅ Transparent pricing and scope</li>
+            <li>✅ Mentorship-driven team culture</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="about">
+      <div class="container grid cols-2">
+        <div class="card">
+          <h2>About BrightDevs</h2>
+          <p class="muted">We started as friends learning to code together. Today, we partner with small businesses to build practical tools: landing pages, simple dashboards, and lightweight internal apps. Our promise is clarity, steady communication, and shipping on time.</p>
+        </div>
+        <div class="card">
+          <h2>How we work</h2>
+          <ul class="list" style="margin:0;padding-left:0;list-style:none">
+            <li>• Plan the minimum that solves the problem</li>
+            <li>• Build iteratively in small milestones</li>
+            <li>• Document and hand over cleanly</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="services">
+      <div class="container">
+        <h2>Services</h2>
+        <div class="grid cols-3">
+          <div class="card">
+            <h3 style="margin-top:0">Websites</h3>
+            <p class="muted">Responsive marketing sites, portfolios, and small business pages using semantic HTML, modern CSS, and vanilla JS.</p>
+            <div class="chip">HTML/CSS/JS</div>
+          </div>
+          <div class="card">
+            <h3 style="margin-top:0">Simple Web Apps</h3>
+            <p class="muted">Prototypes and internal tools with Python backends and basic SQL databases.</p>
+            <div class="chip">Python • SQL</div>
+          </div>
+          <div class="card">
+            <h3 style="margin-top:0">Maintenance</h3>
+            <p class="muted">Lightweight support, tweaks, content updates, and performance improvements.</p>
+            <div class="chip">Retainer-friendly</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="mentorship">
+      <div class="container grid cols-2">
+        <div class="card">
+          <h2>Mentorship First</h2>
+          <p class="muted">We invest time to teach newcomers the fundamentals: HTML, CSS, JavaScript, Python, and SQL. Every project is a learning opportunity with code reviews, pair programming, and simple documentation.</p>
+        </div>
+        <div class="card">
+          <h2>What trainees learn</h2>
+          <ul class="list" style="margin:0;padding-left:0;list-style:none">
+            <li>• Version control with Git & GitHub</li>
+            <li>• Responsive layouts & accessibility</li>
+            <li>• REST APIs, JSON, basic CRUD</li>
+            <li>• Writing readable, maintainable code</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <div class="container">
+        <div class="card">
+          <h2>Contact</h2>
+          <p class="muted">Have a small project in mind or want to learn with us? Let’s talk.</p>
+          <p style="margin:0">Email: <a href="https://www.linkedin.com/in/abhishek-s-raj-16b787340/" target="_blank" rel="noopener">Linked_In</a></p>
+          <p style="margin:6px 0 0">GitHub: <a href="https://github.com/Tamilan-boy" target="_blank" rel="noopener">GitHub.com</a></p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container" style="display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap">
+      <span>© <span id="year"></span> Kural Coders. All rights reserved.</span>
+      <span class="muted">Built with plain HTML & CSS.</span>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
